@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+}
+
+/* HEADER */
+.topbar {
+    background: linear-gradient(90deg, #b91c1c, #ef4444);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+/* MENU */
+.menu {
+    background-color: #111;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    height: 350px;
+    background-image: url("../img/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-text {
+    background: rgba(0,0,0,0.6);
+    color: white;
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* LAYOUT */
+.layout {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* SEZIONI */
+.section-title {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* GRID NEWS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 10px;
+}
+
+.card p {
+    padding: 0 10px 15px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.sidebar h3 {
+    margin-top: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.breaking-link {
+    color: yellow !important;
+}
+
+.breaking-link:hover {
+    text-decoration: underline;
+}
